@@ -1,5 +1,3 @@
-## Services
-
 unshackle doesn't include any services by default. You must create your own services for the platforms you have legal access to.
 
 Unlike similar project's such as [youtube-dl], unshackle does not currently come with any Services. You must develop your
