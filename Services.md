@@ -156,7 +156,7 @@ folder without a `.txt` or `default.txt`, but with another file, then no Cookies
 >   Profile names are case-sensitive and unique per-service. They have no arbitrary character or length limit, but for
 >   convenience sake we don't recommend using any special characters as your terminal may get confused.
 
-## Cookie file format and Extensions
+### Cookie file format and Extensions
 
 Cookies must be in the standard Netscape cookies file format.  
 Recommended Cookie exporter extensions:
