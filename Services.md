@@ -175,7 +175,7 @@ Service Code.
 > Please be careful with who you trust and what you run. The users you collaborate with on Service
 > code could update it with malicious code that you would run via unshackle on the next call.
 
-## Forking
+### Forking
 
 If you are collaborating with a team on multiple services then forking the project is the best way to go.
 
@@ -207,7 +207,7 @@ If you are new to `git` then take a look at [GitHub Desktop](https://desktop.git
 > However, if the core project also has dependency changes your `uv.lock` changes will conflict and you
 > will need to learn how to do conflict resolution/rebasing. It is worth it though!
 
-## Symlinking
+### Symlinking
 
 This is a great option for those who wish to do something like the forking method, but may not care what changes
 happened or when and just want changes synced across a team.
