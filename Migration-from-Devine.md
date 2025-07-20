@@ -9,8 +9,6 @@ find unshackle/services/ -type f -name "*.py" -exec sed -i 's/from devine/from u
 This command will recursively search for Python files in services and replace all instances of `from devine` with `from unshackle`.
 
 
-Here’s a suggested markdown snippet for your migration wiki:
-
 ### Configuration Files
 
 Your `devine.yaml` will function the same—just place its contents into `unshackle.yaml`. All service, credential, and CDM mappings will be recognized by Unshackle without modification. No need to rename keys or restructure; simply copy the configuration over.
